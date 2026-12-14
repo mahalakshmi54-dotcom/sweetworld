@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cake World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎂 SWEET CAKE WORLD</h1>
+    <p>Fresh and Delicious Bakery Items</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('cakes')">Cakes</button>
+    <button onclick="showPage('chocolates')">Chocolates</button>
+    <button onclick="showPage('donuts')">Donuts</button>
+    <button onclick="showPage('cart')">Cart 🛒</button>
+</nav>
+
+<section id="home" class="page">
+    <h2>Welcome to Sweet Cake World! 🍰</h2>
+    <p>Choose your favourite bakery items.</p>
+</section>
+
+<section id="cakes" class="page">
+    <h2>🎂 Cakes</h2>
+    <div id="cakesProducts" class="products"></div>
+    <button onclick="showPage('home')">Back Home</button>
+</section>
+
+<section id="cookies" class="page">
+    <h2>🍪 Cookies</h2>
+    <div id="cookiesProducts" class="products"></div>
+    <button onclick="showPage('home')">Back Home</button>
+</section>
+
+<section id="chocolates" class="page">
+    <h2>🍫 Chocolates</h2>
+    <div id="chocolatesProducts" class="products"></div>
+    <button onclick="showPage('home')">Back Home</button>
+</section>
+
+<section id="donuts" class="page">
+    <h2>🍩 Donuts</h2>
+    <div id="donutsProducts" class="products"></div>
+    <button onclick="showPage('home')">Back Home</button>
+</section>
+
+<section id="cart" class="page">
+    <h2>🛒 My Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="checkout()">Place Order</button>
+    <button onclick="showPage('home')">Continue Shopping</button>
+</section>
+
+<section id="success" class="page">
+    <h2>🎉 Thank You for Shopping!</h2>
+    <p>Your order has been placed successfully.</p>
+    <button onclick="showPage('home')">Go Home</button>
+</section>
+
+<footer>
+    <p>© 2026 Sweet Cake World | Made with ❤️</p>
+</footer>
+
+<script src="style.js"></script>
+</body>
+</html>
